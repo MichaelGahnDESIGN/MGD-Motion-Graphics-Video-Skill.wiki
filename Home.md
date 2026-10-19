@@ -1,10 +1,42 @@
-# MGD Motion Graphics Video Skill
+# MGD Motion Graphics Video Skill – Handbuch
 
-Dokumentation für Reels, YouTube-Videos, Werbefilme, Motion Graphics und Animationen.
+Dieses Wiki erklärt den vollständigen Weg vom ersten Auftrag bis zum geprüften
+Video: Einrichtung, Projektstart, Materialauswahl, Dramaturgie, Animation, Ton,
+Export, Überarbeitung und Übergabe. Der Skill unterstützt unterschiedliche
+Projekte und übernimmt deren Inhalte und Gestaltung. Fantasy ist eine mögliche
+Bildsprache, keine feste Vorgabe.
 
-Der Skill verbindet projektbezogene Materialien mit lokalen Werkzeugen, passenden ECC-Skills und optionalen Medien-Plugins.
+## Direkt loslegen
 
-- [Repository und Installation](https://github.com/MichaelGahnDESIGN/MGD-Motion-Graphics-Video-Skill)
-- [Versionierte Dokumentation](https://github.com/MichaelGahnDESIGN/MGD-Motion-Graphics-Video-Skill/tree/main/docs/wiki)
+1. [Erste Schritte](Erste-Schritte): ein erstes Projekt ohne Vorwissen starten.
+2. [Installation](Installation): globale und projektbezogene Einrichtung.
+3. [Befehle und Prompt-Bibliothek](Befehle): alle 14 Aufrufe mit kopierfertigen Texten.
+4. [Projektstart](Projektstart): Ordner, Thema, Ziel und vorhandene Materialien festlegen.
+5. [Videoarten](Videoarten): den passenden Produktionsweg wählen.
 
-Originaldateien bleiben erhalten. Externe Generierung und Veröffentlichung erfolgen nur im beauftragten Umfang.
+## Produzieren und verbessern
+
+- [Arbeitsablauf](Arbeitsablauf) und [Ordnerstruktur](Ordnerstruktur)
+- [Material und Rechte](Material-und-Rechte)
+- [Bildsprache und Bewegung](Gestaltung-und-Bewegung)
+- [Partikel, Regen und Compositing](Effekte-und-Compositing)
+- [Sprache, Musik und Ton](Audio-und-Untertitel)
+- [Formate und Export](Formate-und-Export)
+- [Qualität und Abnahme](Qualitaet)
+- [Bestehende Videos optimieren](Video-Optimieren)
+
+## Werkzeuge und Betrieb
+
+- [ECC und Plugins](ECC-und-Plugins)
+- [NAS und lokale Arbeitskopien](NAS-und-Projektablage)
+- [Kosten und Datenschutz](Kosten-und-Datenschutz)
+- [Update und Wiederherstellung](Updates-und-Wiederherstellung)
+- [Problemlösung und FAQ](Probleme-und-FAQ)
+- [Technische Referenz](Technische-Referenz)
+- [Entwicklung und Prüfung](Entwicklung-und-Tests)
+- [Quellen und Begriffe](Quellen-und-Begriffe)
+
+Version **0.2.0** ergänzt spezialisierte Aufrufe und dieses Handbuch. Der neutrale
+Starter aus 0.1.0 bleibt die Grundlage. Der Hauptskill und die Aufrufe müssen in
+der jeweiligen Agentenumgebung installiert sein; eine GitHub-Seite allein richtet
+keine lokalen Befehle ein.
