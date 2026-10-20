@@ -14,6 +14,7 @@
 - [Formate und Export](Formate-und-Export)
 - [Qualität](Qualitaet)
 - [ECC und Plugins](ECC-und-Plugins)
+- [Charakter-Sheets und LoRA](Charaktere-und-LoRA)
 - [Kosten und Datenschutz](Kosten-und-Datenschutz)
 - [NAS-Arbeit](NAS-und-Projektablage)
 - [Updates und Wiederherstellung](Updates-und-Wiederherstellung)
