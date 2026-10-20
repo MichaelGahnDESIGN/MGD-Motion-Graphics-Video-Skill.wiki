@@ -3,17 +3,18 @@
   "files": {
     "Anime.md": "47f1988877363ee6665394f0cd9e9d39134ed7392887819e825fff0054d7e65e",
     "Arbeitsablauf.md": "51eeb4d71345b747686d2e5f13373b696fee871db05336f9bfa1d08687761ecf",
-    "Audio-und-Untertitel.md": "8161d36c4629b6ca74f762738e83bbfbd1052bcfde7cf6d756210adee16072ce",
+    "Audio-und-Untertitel.md": "2bf59eb33f7400e140a6bf9ff832d9b8240921b5d27b71be6a6e7599808f751d",
     "Befehle.md": "3ef09c05b2f184d6292f3563920fd1eada2b6b688aa463cea049a876083781c1",
     "Charaktere-und-LoRA.md": "3ce7c475b9dbbacc4959ede0c923d975e5953ec2f4cf8647c97380eb8fc356db",
     "ECC-und-Plugins.md": "aeb6380b4e3854e93cebcbb274b1a630996b05f72b8c839f3347919b64469a73",
     "Effekte-und-Compositing.md": "e0359b262bfcca2a251e0ece5886af257daa84534abca3d4f95eb173df637438",
+    "ElevenLabs-MCP.md": "e63a664fda042fd45c97d369d90b48dd42a3ca0b183b3e09df21f99bf6063e91",
     "Entwicklung-und-Tests.md": "c98981659a772c9b73cd57764e3a93794e9b048446286f6227e0281ed3906528",
     "Erklaervideos.md": "b8f8e9233328e82b76f6693e70d9a1655e4443e363b7a83f8b326aebcdc59245",
     "Erste-Schritte.md": "73d944b1444feb37516c5ddcdc63975f12839a5db141d9a891f4674147a59d03",
     "Formate-und-Export.md": "4d6348382b31bf77895d6107675ce1e09f7c05eb77216590cd341cacee86cba7",
     "Gestaltung-und-Bewegung.md": "51ae15bed9944fd139caac815dc89185fe86a3c2f2a78939dda5f697407994b0",
-    "Home.md": "30fef4d7ef4cf989a13b2a09bcef83e1a18137c02f44c8b2febb74d8e74d8ef8",
+    "Home.md": "2b0f1155acfeb51f1f5b169a08230feb4d9296ecf04c75d6b48356fcc3c904a9",
     "Installation.md": "0790be8c94956bfb3e7e722b8e656dcddfda8f9bdcc2f0b52d4c7cab96bb2b3e",
     "Kosten-und-Datenschutz.md": "c29cdfdfe6fa0b88fd452df2ec0e99b18d2cd0ad58184ee1fd890d2adb55f41a",
     "Logo-Animationen.md": "4f295297d23ae4f6a8a844bc32c65a76a04645f94a70cd86b9b812ec5105a310",
@@ -37,6 +38,6 @@
     "Werbefilme.md": "057e8492a0be717bf49e52b0bac85e288287733c5c927aed9b89aea7a5212a6a",
     "YouTube.md": "87ca81d961a52b44e21a269f70242b6d07296f4b1a4503894d750d589820755e",
     "_Footer.md": "c9214f127357e017b49cb788bf6deeed030d8c8dcbd1e6ec9e5e4656f7aff109",
-    "_Sidebar.md": "0c2a89649025f5f1eacc07a71f3216789797797ff6121820a538efa0ab32ebdf"
+    "_Sidebar.md": "ce7d657581d9b169929ac6df039b1bbbf4dea18b4f41c01330018f348a67a872"
   }
 }

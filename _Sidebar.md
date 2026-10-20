@@ -11,6 +11,7 @@
 - [Gestaltung und Bewegung](Gestaltung-und-Bewegung)
 - [Effekte und Compositing](Effekte-und-Compositing)
 - [Audio und Untertitel](Audio-und-Untertitel)
+- [ElevenLabs-MCP](ElevenLabs-MCP)
 - [Formate und Export](Formate-und-Export)
 - [Qualität](Qualitaet)
 - [ECC und Plugins](ECC-und-Plugins)

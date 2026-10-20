@@ -21,6 +21,7 @@ Bildsprache, keine feste Vorgabe.
 - [Bildsprache und Bewegung](Gestaltung-und-Bewegung)
 - [Partikel, Regen und Compositing](Effekte-und-Compositing)
 - [Sprache, Musik und Ton](Audio-und-Untertitel)
+- [ElevenLabs-MCP und natürliche Sprecherstimmen](ElevenLabs-MCP)
 - [Formate und Export](Formate-und-Export)
 - [Qualität und Abnahme](Qualitaet)
 - [Bestehende Videos optimieren](Video-Optimieren)
